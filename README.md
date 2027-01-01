@@ -3,7 +3,7 @@
 **Elastic Spectral Bounding: Preserving Plasticity in Continual Reinforcement Learning via Exact Proximal Conditioning**  
 *Mohammad Fazlikhani — Iran University of Science and Technology (IUST)*  
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--2452--6053-A6CE39?logo=orcid)](https://orcid.org/0009-0001-2452-6053)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25854747.svg)](https://doi.org/10.5281/zenodo.25854747)
 ---
 
 ## Overview
